@@ -42,8 +42,7 @@ h1 { font: 500 clamp(3rem, 7vw, 5.5rem)/.99 var(--serif); letter-spacing: -.06em
 .bio { max-width: 68ch; }
 .bio p { margin-bottom: 1.05rem; }
 .portrait-panel { position: relative; margin: 0; padding: 0 0 1rem; }
-.portrait-frame { padding: 10px; border: 1px solid var(--line); background: white; border-radius: 3px; }
-.portrait-frame img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; }
+.portrait-frame { padding: 10px; border: 1px solid var(--line); background: white; border-radius: 3px; }.portrait-frame img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; }
 .portrait-caption { display: flex; justify-content: space-between; gap: .7rem; padding-top: .8rem; font-size: .78rem; font-weight: 550; color: var(--muted); }
 .portrait-caption span:first-child { color: var(--blue); text-transform: uppercase; letter-spacing: .08em; font-weight: 750; }
 .section { border-top: 1px solid var(--line); padding-block: 3.2rem; }
