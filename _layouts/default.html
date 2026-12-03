@@ -5,13 +5,15 @@ layout: compress
 {% include base_path %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.locale | default: "en" | slice: 0,2 }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    <link rel="stylesheet" href="{{ '/assets/css/academic-redesign.css' | relative_url }}">
   </head>
 
-  <body>
+  <body class="academic-redesign" data-page="{{ page.url | escape }}">
+    <a class="academic-skip" href="#main">Skip to content</a>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
