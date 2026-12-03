@@ -15,7 +15,7 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    <h3 class="author__name">{% if author.name == "Pengfei Lyu (吕鹏飞)" %}<span lang="en" style="white-space: nowrap;">Pengfei Lyu</span><br><span lang="zh-Hans" style="white-space: nowrap;">吕鹏飞</span>{% else %}{{ author.name }}{% endif %}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
